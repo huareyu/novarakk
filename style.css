@@ -61,6 +61,11 @@
 }
 
 /* Settings Panel */
+.sw-storage-status { display: grid; gap: 8px; padding: 12px; margin-bottom: 14px; border: 1px solid var(--SmartThemeBorderColor, #555); border-radius: 8px; min-width: 0; }
+.sw-storage-status small { opacity: 0.8; overflow-wrap: anywhere; }
+.sw-storage-status button { min-height: 44px; width: 100%; white-space: normal; }
+.sw-storage-folder { display: grid; gap: 5px; margin-bottom: 10px; }
+.sw-storage-folder select { width: 100%; min-width: 0; min-height: 44px; }
 /* Native regeneration dialog: content scrolls, header and actions remain reachable. */
 dialog.iig-regen-dialog {
     position: fixed;
